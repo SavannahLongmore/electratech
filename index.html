@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>ElectraTech</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" type="text/css" media="screen" href="css/styles.css" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+<div id="headerWrapper">
+  <header>
+          <img src="images/favicon.png" alt="logo" width="40" height="40" class="logo">
+            <h1 class="logoText">
+  <span class="electra">Electra</span><span class="tech">Tech</span>
+</h1>
+
+    <nav id="primaryNav">
+      <button class="navToggle" aria-label="Open navigation">&#9776;</button>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#" class="active">Shop</a></li>
+        <li><a href="#" >Trade-in</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Account</a></li>
+      </ul>
+    </nav>
+  </header>
+</div>
+  <!-- end header wrapper -->
+
+  <div id="mainWrapper">
+    <main>
+
+<section class="hero">
+  <picture class="heroMedia">
+    <source media="(max-width: 700px)" srcset="images/hero-small.webp">
+    <source media="(max-width: 1100px)" srcset="images/hero-medium.webp">
+    <img
+      src="images/hero-large.webp"
+      alt="Modern smartphones displayed in a sleek lineup"
+      loading="eager"
+      fetchpriority="high">
+  </picture>
+
+  <div class="heroContent">
+    <div class="heroText">
+      <h1>Explore the Latest Phones</h1>
+      <p>
+        Discover powerful devices, compare features, and find the perfect phone <br> for your lifestyle.
+      </p>
+      <a href="#" class="heroBtn">Shop Devices</a>
+    </div>
+  </div>
+</section>
+
+      <section class="row">
+        <div class="column small-12 medium-12 large-12">
+          <div class="heroBox">
+            <h2>Smart mobile choices made simple</h2>
+            <p>
+              ElectraTech helps users compare devices, explore plans, and find the best fit
+              for their lifestyle with a clean mobile-first experience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+<section class="row colored-row">
+  <div class="column small-12 medium-6 large-6">
+    <div class="infoBox">
+      <img src="images/group-phone.webp" alt="Modern smartphones" loading="lazy">
+      <h2>Modern Devices</h2>
+      <p>Compare sleek phones designed for performance, photography, and battery life.</p>
+    </div>
+  </div>
+
+  <div class="column small-12 medium-6 large-6">
+    <div class="infoBox">
+      <img src="images/hicking-phone.webp" alt="Phone coverage outdoors" loading="lazy">
+      <h2>Reliable Coverage</h2>
+      <p>Stay connected with flexible plans and dependable service wherever you go.</p>
+    </div>
+  </div>
+</section>
+
+<section class="row">
+  
+  <!-- Easy Setup -->
+  <div class="column small-12 medium-6 large-4">
+    <div class="featureBox">
+      <img src="images/settings.svg" alt="Easy Setup" class="featureIcon">
+      <h3>Easy Setup</h3>
+      <p>Quick activation and easy onboarding for new customers.</p>
+    </div>
+  </div>
+
+  <!-- Clear Pricing -->
+  <div class="column small-12 medium-6 large-4">
+    <div class="featureBox">
+      <img src="images/money.svg" alt="Clear Pricing" class="featureIcon">
+      <h3>Clear Pricing</h3>
+      <p>No confusing language—just straightforward pricing and options.</p>
+    </div>
+  </div>
+
+  <!-- Helpful Support -->
+  <div class="column small-12 medium-12 large-4">
+    <div class="featureBox">
+      <img src="images/customer-service.svg" alt="Helpful Support" class="featureIcon">
+      <h3>Helpful Support</h3>
+      <p>Friendly assistance when users need guidance, upgrades, or answers.</p>
+    </div>
+  </div>
+
+</section>
+    </main>
+  </div>
+
+  <!-- end main wrapper -->
+   <!-- <img src="images/favicon.png" alt="logo" width="40" height="40" class="footerLogo">-->
+<div id="footerWrapper">
+  <footer class="footer">
+    <div class="footerCol contact">
+      <h4>Contact</h4>
+      <p>ElectraTech Devices</p>
+      <p><a href="mailto:support@electratech.com">support@electratech.com</a></p>
+      <p><a href="tel:18005551234">1-800-555-1234</a></p>
+    </div>
+
+    <div class="footerCol social">
+      <h4>Follow</h4>
+      <div class="socialRow">
+        <a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="#" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+        <a href="#" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+        <a href="#" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="#" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a>
+      </div>
+      <a href="#" class="footerCta">Shop Devices</a>
+    </div>
+
+    <div class="footerCol location">
+      <h4>Location</h4>
+      <address>
+        128 Digital Avenue<br>
+        Salt Lake City, UT
+      </address>
+      <p class="hours">
+        Mon–Fri 9am–6pm<br>
+        Sat 10am–4pm<br>
+        Sun Closed
+      </p>
+    </div>
+
+    <div class="footerBottom">
+      <p class="legal">&copy; <span id="year"></span> &bull; Savannah Longmore</p>
+      <div class="fineLinks">
+        <a href="#">Privacy</a>
+        <span>&bull;</span>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+</div>
+    <script src="js/scripts.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+@for $i from 1 through 12 {
+  $w: calc($i / 12) * 100%;
+
+  .medium-#{$i} {
+    flex: 0 0 $w;
+    max-width: $w;
+  }
+}
+
+header,
+main,
+footer {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+/* --------------------------- HEADER / NAV MEDIUM --------------------------- */
+header {
+  min-height: 84px;
+}
+
+.logo img {
+  max-width: 235px;
+}
+
+.navToggle {
+  display: block;
+}
+
+#primaryNav {
+  position: relative;
+}
+
+#primaryNav ul {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  right: 0;
+  width: 220px;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem;
+  display: none;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(23, 32, 51, 0.16);
+  border: 1px solid rgba(23, 32, 51, 0.08);
+}
+
+#primaryNav ul.open {
+  display: block;
+}
+
+#primaryNav li a {
+  display: block;
+  padding: 0.85rem 1rem;
+}
+
+#primaryNav li a:hover,
+#primaryNav li a:focus {
+  background: rgba(255, 255, 255, 0.28);
+  color: #000;
+}
+
+#primaryNav li a.active,
+#primaryNav li.active a {
+  background: rgba(255, 255, 255, 0.38);
+  color: #000;
+}
+
+
+  .hero {
+    height: 200px;
+  }
+
+  .heroText {
+    left: 2rem;
+  }
+
+  .heroText h1 {
+    font-size: 1.7rem;
+  }
+
+  .heroText p {
+    font-size: 0.95rem;
+  }
+
+  .heroBtn {
+    font-size: 0.8rem;
+    padding: 0.55rem 1rem;
+  }
+
+/* --------------------------- MAIN MEDIUM --------------------------- */
+main > h1 {
+  font-size: 2.7rem;
+  text-align: left;
+}
+
+.heroBox {
+  padding: 2.2rem;
+}
+
+.heroBox h2 {
+  font-size: 2.2rem;
+}
+
+.infoBox,
+.featureBox {
+  padding: 1.6rem;
+}
+
+.infoBox img {
+  height: 220px;
+}
+
+/* --------------------------- FOOTER MEDIUM --------------------------- */
+.footerCol.social {
+  text-align: center;
+}
+
+.socialRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.footerCta {
+  display: inline-block;
+  margin: 0 auto;
+}
+
+.footerBottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  text-align: center;
+  flex-wrap: wrap;
+}
